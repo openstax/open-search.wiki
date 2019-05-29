@@ -20,6 +20,6 @@ Begin with these N & M items not in SQS, DynamoDB, and ElasticSearch.
       1. _Verify M DeleteIndexJob(s) items in TodoQueue_
    1. run `WorkIndexJobs.new.call`. 
       1. _Verify M successful DoneIndexJob(s) items in DoneQueue._  
-      1. _Verify M books removed ElasticSearch _     
+      1. _Verify M books removed ElasticSearch_     
    1. run `MonitorIndexJobs.new.call`. 
       1. _Verify that the M books are deleted from DynamoDB._
