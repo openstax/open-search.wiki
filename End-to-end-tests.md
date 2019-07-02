@@ -1,7 +1,7 @@
 # End to End testing.  
 
 Begin with these N & M items not in SQS, DynamoDB, and ElasticSearch.  
-* rake dynamoid:create_tables  #if u need to create tables
+*  rake dynamoid:create_tables  #if u need to create tables
 
 1. N successful indexings. 
    1. Create a Rex release for N books.  
