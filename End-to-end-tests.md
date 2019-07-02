@@ -1,6 +1,7 @@
 # End to End testing.  
 
 Begin with these N & M items not in SQS, DynamoDB, and ElasticSearch.  
+* rake dynamoid:create_tables  #if u need to create tables
 
 1. N successful indexings. 
    1. Create a Rex release for N books.  
@@ -23,3 +24,6 @@ Begin with these N & M items not in SQS, DynamoDB, and ElasticSearch.
       1. _Verify M books removed ElasticSearch_     
    1. run `MonitorIndexJobs.new.call`. 
       1. _Verify that the M books are deleted from DynamoDB._
+
+Try a search
+e.g, http://localhost:4003/api/v0/search?books=031da8d3-b525-429c-80cf-6c8ed997733a@14.4&q=quantum&index_strategy=I1&search_strategy=s1
