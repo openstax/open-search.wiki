@@ -3,6 +3,7 @@
 Begin with these N & M items not in SQS, DynamoDB, and ElasticSearch.  
 *  rake dynamoid:create_tables  #if u need to create tables
 
+## Test plan. 
 1. N successful indexings. 
    1. Create a Rex release for N books.  
    1. run `EnqueueIndexJobs.new.call`. 
